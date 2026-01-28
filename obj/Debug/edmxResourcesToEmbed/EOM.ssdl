@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="EOMNotifyModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="EOMNotification_HeaderPickUp">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="OrderNumber" Type="varchar" MaxLength="50" />
+    <Property Name="OrderDate" Type="datetime" />
+    <Property Name="TiendaId" Type="varchar" MaxLength="50" />
+    <Property Name="Tienda" Type="varchar" MaxLength="100" />
+    <Property Name="NombreCliente" Type="varchar" MaxLength="100" />
+    <Property Name="ApellidoCliente" Type="varchar" MaxLength="100" />
+    <Property Name="Direccion1" Type="varchar" MaxLength="255" />
+    <Property Name="Direccion2" Type="varchar" MaxLength="255" />
+    <Property Name="Ciudad" Type="varchar" MaxLength="100" />
+    <Property Name="Estado" Type="varchar" MaxLength="100" />
+    <Property Name="CodigoPostal" Type="varchar" MaxLength="20" />
+    <Property Name="Pais" Type="varchar" MaxLength="100" />
+    <Property Name="TelefonoCliente" Type="varchar" MaxLength="50" />
+    <Property Name="CorreoCliente" Type="varchar" MaxLength="100" />
+    <Property Name="MetodoPago" Type="varchar" MaxLength="50" />
+    <Property Name="MetodoEntrega" Type="varchar" MaxLength="50" />
+    <Property Name="TotalPiezas" Type="int" />
+    <Property Name="Estatus" Type="varchar" MaxLength="50" />
+    <Property Name="TotalOrden" Type="decimal" Precision="10" Scale="2" />
+    <Property Name="canal_venta" Type="int" />
+    <Property Name="MetodoPagoId" Type="int" />
+  </EntityType>
+  <EntityContainer Name="EOMNotifyModelStoreContainer">
+    <EntitySet Name="EOMNotification_HeaderPickUp" EntityType="Self.EOMNotification_HeaderPickUp" Schema="dbo" store:Type="Tables" />
+  </EntityContainer>
+</Schema>

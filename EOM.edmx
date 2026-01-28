@@ -1,0 +1,129 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+  <!-- EF Runtime content -->
+  <edmx:Runtime>
+    <!-- SSDL content -->
+    <edmx:StorageModels>
+    <Schema Namespace="EOMNotifyModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+        <EntityType Name="EOMNotification_HeaderPickUp">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+          <Property Name="OrderNumber" Type="varchar" MaxLength="50" />
+          <Property Name="OrderDate" Type="datetime" />
+          <Property Name="TiendaId" Type="varchar" MaxLength="50" />
+          <Property Name="Tienda" Type="varchar" MaxLength="100" />
+          <Property Name="NombreCliente" Type="varchar" MaxLength="100" />
+          <Property Name="ApellidoCliente" Type="varchar" MaxLength="100" />
+          <Property Name="Direccion1" Type="varchar" MaxLength="255" />
+          <Property Name="Direccion2" Type="varchar" MaxLength="255" />
+          <Property Name="Ciudad" Type="varchar" MaxLength="100" />
+          <Property Name="Estado" Type="varchar" MaxLength="100" />
+          <Property Name="CodigoPostal" Type="varchar" MaxLength="20" />
+          <Property Name="Pais" Type="varchar" MaxLength="100" />
+          <Property Name="TelefonoCliente" Type="varchar" MaxLength="50" />
+          <Property Name="CorreoCliente" Type="varchar" MaxLength="100" />
+          <Property Name="MetodoPago" Type="varchar" MaxLength="50" />
+          <Property Name="MetodoEntrega" Type="varchar" MaxLength="50" />
+          <Property Name="TotalPiezas" Type="int" />
+          <Property Name="Estatus" Type="varchar" MaxLength="50" />
+          <Property Name="TotalOrden" Type="decimal" Precision="10" Scale="2" />
+          <Property Name="canal_venta" Type="int" />
+          <Property Name="MetodoPagoId" Type="int" />
+        </EntityType>
+        <EntityContainer Name="EOMNotifyModelStoreContainer">
+          <EntitySet Name="EOMNotification_HeaderPickUp" EntityType="Self.EOMNotification_HeaderPickUp" Schema="dbo" store:Type="Tables" />
+        </EntityContainer>
+      </Schema></edmx:StorageModels>
+    <!-- CSDL content -->
+    <edmx:ConceptualModels>
+      <Schema Namespace="EOMNotifyModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+        <EntityType Name="EOMNotification_HeaderPickUp">
+          <Key>
+            <PropertyRef Name="Id" />
+          </Key>
+          <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+          <Property Name="OrderNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="OrderDate" Type="DateTime" Precision="3" />
+          <Property Name="TiendaId" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="Tienda" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="NombreCliente" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="ApellidoCliente" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Direccion1" Type="String" MaxLength="255" FixedLength="false" Unicode="false" />
+          <Property Name="Direccion2" Type="String" MaxLength="255" FixedLength="false" Unicode="false" />
+          <Property Name="Ciudad" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="Estado" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="CodigoPostal" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+          <Property Name="Pais" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="TelefonoCliente" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="CorreoCliente" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+          <Property Name="MetodoPago" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="MetodoEntrega" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="TotalPiezas" Type="Int32" />
+          <Property Name="Estatus" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+          <Property Name="TotalOrden" Type="Decimal" Precision="10" Scale="2" />
+          <Property Name="canal_venta" Type="Int32" />
+          <Property Name="MetodoPagoId" Type="Int32" />
+        </EntityType>
+        <EntityContainer Name="EOMNotifyEntities" annotation:LazyLoadingEnabled="true">
+          <EntitySet Name="EOMNotification_HeaderPickUp" EntityType="Self.EOMNotification_HeaderPickUp" />
+        </EntityContainer>
+      </Schema>
+    </edmx:ConceptualModels>
+    <!-- C-S mapping content -->
+    <edmx:Mappings>
+      <Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+        <EntityContainerMapping StorageEntityContainer="EOMNotifyModelStoreContainer" CdmEntityContainer="EOMNotifyEntities">
+          <EntitySetMapping Name="EOMNotification_HeaderPickUp">
+            <EntityTypeMapping TypeName="EOMNotifyModel.EOMNotification_HeaderPickUp">
+              <MappingFragment StoreEntitySet="EOMNotification_HeaderPickUp">
+                <ScalarProperty Name="MetodoPagoId" ColumnName="MetodoPagoId" />
+                <ScalarProperty Name="canal_venta" ColumnName="canal_venta" />
+                <ScalarProperty Name="Id" ColumnName="Id" />
+                <ScalarProperty Name="OrderNumber" ColumnName="OrderNumber" />
+                <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+                <ScalarProperty Name="TiendaId" ColumnName="TiendaId" />
+                <ScalarProperty Name="Tienda" ColumnName="Tienda" />
+                <ScalarProperty Name="NombreCliente" ColumnName="NombreCliente" />
+                <ScalarProperty Name="ApellidoCliente" ColumnName="ApellidoCliente" />
+                <ScalarProperty Name="Direccion1" ColumnName="Direccion1" />
+                <ScalarProperty Name="Direccion2" ColumnName="Direccion2" />
+                <ScalarProperty Name="Ciudad" ColumnName="Ciudad" />
+                <ScalarProperty Name="Estado" ColumnName="Estado" />
+                <ScalarProperty Name="CodigoPostal" ColumnName="CodigoPostal" />
+                <ScalarProperty Name="Pais" ColumnName="Pais" />
+                <ScalarProperty Name="TelefonoCliente" ColumnName="TelefonoCliente" />
+                <ScalarProperty Name="CorreoCliente" ColumnName="CorreoCliente" />
+                <ScalarProperty Name="MetodoPago" ColumnName="MetodoPago" />
+                <ScalarProperty Name="MetodoEntrega" ColumnName="MetodoEntrega" />
+                <ScalarProperty Name="TotalPiezas" ColumnName="TotalPiezas" />
+                <ScalarProperty Name="Estatus" ColumnName="Estatus" />
+                <ScalarProperty Name="TotalOrden" ColumnName="TotalOrden" />
+              </MappingFragment>
+            </EntityTypeMapping>
+          </EntitySetMapping>
+        </EntityContainerMapping>
+      </Mapping>
+    </edmx:Mappings>
+  </edmx:Runtime>
+  <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <Connection>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="MetadataArtifactProcessing" Value="EmbedInOutputAssembly" />
+      </DesignerInfoPropertySet>
+    </Connection>
+    <Options>
+      <DesignerInfoPropertySet>
+        <DesignerProperty Name="ValidateOnBuild" Value="true" />
+        <DesignerProperty Name="EnablePluralization" Value="false" />
+        <DesignerProperty Name="IncludeForeignKeysInModel" Value="true" />
+        <DesignerProperty Name="UseLegacyProvider" Value="false" />
+        <DesignerProperty Name="CodeGenerationStrategy" Value="Ninguno" />
+      </DesignerInfoPropertySet>
+    </Options>
+    <!-- Diagram content (shape and connector positions) -->
+    <Diagrams></Diagrams>
+  </Designer>
+</edmx:Edmx>

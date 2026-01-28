@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="EOMNotifyModelStoreContainer" CdmEntityContainer="EOMNotifyEntities">
+    <EntitySetMapping Name="EOMNotification_Detail">
+      <EntityTypeMapping TypeName="EOMNotifyModel.EOMNotification_Detail">
+        <MappingFragment StoreEntitySet="EOMNotification_Detail">
+          <ScalarProperty Name="order_number" ColumnName="order_number" />
+          <ScalarProperty Name="order_item_type" ColumnName="order_item_type" />
+          <ScalarProperty Name="quantity" ColumnName="quantity" />
+          <ScalarProperty Name="item_total" ColumnName="item_total" />
+          <ScalarProperty Name="item_shipping_carrier_name" ColumnName="item_shipping_carrier_name" />
+          <ScalarProperty Name="sku" ColumnName="sku" />
+          <ScalarProperty Name="sku_id" ColumnName="sku_id" />
+          <ScalarProperty Name="supplier_name" ColumnName="supplier_name" />
+          <ScalarProperty Name="item_shipping_tracking" ColumnName="item_shipping_tracking" />
+          <ScalarProperty Name="item_price" ColumnName="item_price" />
+          <ScalarProperty Name="item_status_id" ColumnName="item_status_id" />
+          <ScalarProperty Name="item_status_description" ColumnName="item_status_description" />
+          <ScalarProperty Name="fecha_creacion" ColumnName="fecha_creacion" />
+          <ScalarProperty Name="fecha_modificacion" ColumnName="fecha_modificacion" />
+          <ScalarProperty Name="item_id" ColumnName="item_id" />
+          <ScalarProperty Name="row_creationdate" ColumnName="row_creationdate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EOMNotification_Header">
+      <EntityTypeMapping TypeName="EOMNotifyModel.EOMNotification_Header">
+        <MappingFragment StoreEntitySet="EOMNotification_Header">
+          <ScalarProperty Name="order_id" ColumnName="order_id" />
+          <ScalarProperty Name="orden_number" ColumnName="orden_number" />
+          <ScalarProperty Name="order_type" ColumnName="order_type" />
+          <ScalarProperty Name="transaction_date" ColumnName="transaction_date" />
+          <ScalarProperty Name="order_date" ColumnName="order_date" />
+          <ScalarProperty Name="OrderStatus" ColumnName="OrderStatus" />
+          <ScalarProperty Name="affiliate_externalid" ColumnName="affiliate_externalid" />
+          <ScalarProperty Name="order_total" ColumnName="order_total" />
+          <ScalarProperty Name="customer_crm_id" ColumnName="customer_crm_id" />
+          <ScalarProperty Name="customer_email" ColumnName="customer_email" />
+          <ScalarProperty Name="customer_firstname" ColumnName="customer_firstname" />
+          <ScalarProperty Name="customer_lastname" ColumnName="customer_lastname" />
+          <ScalarProperty Name="fecha_creacion" ColumnName="fecha_creacion" />
+          <ScalarProperty Name="fecha_modificacion" ColumnName="fecha_modificacion" />
+          <ScalarProperty Name="row_creationdate" ColumnName="row_creationdate" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="EOMNotification_HeaderPickUp">
+      <EntityTypeMapping TypeName="EOMNotifyModel.EOMNotification_HeaderPickUp">
+        <MappingFragment StoreEntitySet="EOMNotification_HeaderPickUp">
+          <ScalarProperty Name="TotalOrden" ColumnName="TotalOrden" />
+          <ScalarProperty Name="Estatus" ColumnName="Estatus" />
+          <ScalarProperty Name="TotalPiezas" ColumnName="TotalPiezas" />
+          <ScalarProperty Name="MetodoEntrega" ColumnName="MetodoEntrega" />
+          <ScalarProperty Name="MetodoPago" ColumnName="MetodoPago" />
+          <ScalarProperty Name="CorreoCliente" ColumnName="CorreoCliente" />
+          <ScalarProperty Name="TelefonoCliente" ColumnName="TelefonoCliente" />
+          <ScalarProperty Name="Pais" ColumnName="Pais" />
+          <ScalarProperty Name="CodigoPostal" ColumnName="CodigoPostal" />
+          <ScalarProperty Name="Estado" ColumnName="Estado" />
+          <ScalarProperty Name="Ciudad" ColumnName="Ciudad" />
+          <ScalarProperty Name="Direccion2" ColumnName="Direccion2" />
+          <ScalarProperty Name="Direccion1" ColumnName="Direccion1" />
+          <ScalarProperty Name="NombreCliente" ColumnName="NombreCliente" />
+          <ScalarProperty Name="Tienda" ColumnName="Tienda" />
+          <ScalarProperty Name="MetodoCompra" ColumnName="MetodoCompra" />
+          <ScalarProperty Name="OrderDate" ColumnName="OrderDate" />
+          <ScalarProperty Name="OrderNumber" ColumnName="OrderNumber" />
+          <ScalarProperty Name="Id" ColumnName="Id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

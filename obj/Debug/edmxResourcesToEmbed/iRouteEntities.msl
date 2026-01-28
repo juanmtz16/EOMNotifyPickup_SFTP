@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="iRouteModelStoreContainer" CdmEntityContainer="iRouteEntities">
+    <EntitySetMapping Name="ConfigRappi">
+      <EntityTypeMapping TypeName="iRouteModel.ConfigRappi">
+        <MappingFragment StoreEntitySet="ConfigRappi">
+          <ScalarProperty Name="id" ColumnName="id" />
+          <ScalarProperty Name="Campo" ColumnName="Campo" />
+          <ScalarProperty Name="Value" ColumnName="Value" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+    <EntitySetMapping Name="Rel_CanalVentaTienda">
+      <EntityTypeMapping TypeName="iRouteModel.Rel_CanalVentaTienda">
+        <MappingFragment StoreEntitySet="Rel_CanalVentaTienda">
+          <ScalarProperty Name="canal_venta_id" ColumnName="canal_venta_id" />
+          <ScalarProperty Name="tienda_id" ColumnName="tienda_id" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>

@@ -1,0 +1,166 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\config\\sftpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:config\\sftpconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|c:\\users\\dell\\onedrive\\desktop\\sftpfileprocessor\\sftpfileprocessor\\services\\fileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:services\\fileprocessor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\logs\\loghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:logs\\loghelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\services\\sftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:services\\sftpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\models\\sftpordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:models\\sftpordermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\models\\magentoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACC21243-E797-4256-9274-5A0A39FF98AD}|SFTPFileProcessor.csproj|solutionrelative:models\\magentoorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:254354193:0:{71f361cc-493f-47c0-923f-f2570b6f8618}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SFTPOrderModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Models\\SFTPOrderModel.cs",
+              "RelativeDocumentMoniker": "Models\\SFTPOrderModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Models\\SFTPOrderModel.cs",
+              "RelativeToolTip": "Models\\SFTPOrderModel.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAA1wJgAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-16T16:50:36.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MagentoOrder.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Models\\MagentoOrder.cs",
+              "RelativeDocumentMoniker": "Models\\MagentoOrder.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Models\\MagentoOrder.cs",
+              "RelativeToolTip": "Models\\MagentoOrder.cs",
+              "ViewState": "AgIAACsBAAAAAAAAAIA3wDQBAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-09T23:19:09.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\App.config",
+              "RelativeDocumentMoniker": "App.config",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\App.config",
+              "RelativeToolTip": "App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-03-25T19:07:47.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LogHelper.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Logs\\LogHelper.cs",
+              "RelativeDocumentMoniker": "Logs\\LogHelper.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Logs\\LogHelper.cs",
+              "RelativeToolTip": "Logs\\LogHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T00:17:40.696Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SFTPService.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Services\\SFTPService.cs",
+              "RelativeDocumentMoniker": "Services\\SFTPService.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Services\\SFTPService.cs",
+              "RelativeToolTip": "Services\\SFTPService.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwCkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T00:17:13.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "SFTPConfig.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Config\\SFTPConfig.cs",
+              "RelativeDocumentMoniker": "Config\\SFTPConfig.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Config\\SFTPConfig.cs",
+              "RelativeToolTip": "Config\\SFTPConfig.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAswCQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T00:16:34.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FileProcessor.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Services\\FileProcessor.cs",
+              "RelativeDocumentMoniker": "Services\\FileProcessor.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Services\\FileProcessor.cs",
+              "RelativeToolTip": "Services\\FileProcessor.cs",
+              "ViewState": "AgIAAEoBAAAAAAAAAAAYwEEBAABhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T00:17:28.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\OneDrive\\Desktop\\SFTPFileProcessor\\SFTPFileProcessor\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-25T00:12:34.789Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

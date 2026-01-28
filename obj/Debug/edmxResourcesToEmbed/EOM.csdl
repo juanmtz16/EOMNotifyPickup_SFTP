@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="EOMNotifyModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="EOMNotification_HeaderPickUp">
+    <Key>
+      <PropertyRef Name="Id" />
+    </Key>
+    <Property Name="Id" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderNumber" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="OrderDate" Type="DateTime" Precision="3" />
+    <Property Name="TiendaId" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="Tienda" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="NombreCliente" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="ApellidoCliente" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Direccion1" Type="String" MaxLength="255" FixedLength="false" Unicode="false" />
+    <Property Name="Direccion2" Type="String" MaxLength="255" FixedLength="false" Unicode="false" />
+    <Property Name="Ciudad" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="Estado" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="CodigoPostal" Type="String" MaxLength="20" FixedLength="false" Unicode="false" />
+    <Property Name="Pais" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="TelefonoCliente" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="CorreoCliente" Type="String" MaxLength="100" FixedLength="false" Unicode="false" />
+    <Property Name="MetodoPago" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="MetodoEntrega" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="TotalPiezas" Type="Int32" />
+    <Property Name="Estatus" Type="String" MaxLength="50" FixedLength="false" Unicode="false" />
+    <Property Name="TotalOrden" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="canal_venta" Type="Int32" />
+    <Property Name="MetodoPagoId" Type="Int32" />
+  </EntityType>
+  <EntityContainer Name="EOMNotifyEntities" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="EOMNotification_HeaderPickUp" EntityType="Self.EOMNotification_HeaderPickUp" />
+  </EntityContainer>
+</Schema>
